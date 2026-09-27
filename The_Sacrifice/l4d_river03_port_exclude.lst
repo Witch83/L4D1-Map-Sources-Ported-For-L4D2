@@ -1,0 +1,101 @@
+detail/detailsprites
+dev/dev_measurewall01d
+editor/orange
+models/gibs/hgibs/skull1
+models/gibs/hgibs/skull1_normal
+models/props_equipment/oxygentank01
+
+tools/toolsskybox
+tools/toolsareaportal-dx10
+tools/toolsclip-dx10
+tools/toolshint-dx10
+tools/toolsinvisible-dx10
+tools/toolsskip-dx10
+tools/toolstrigger-dx10
+tools/toolsnodraw
+tools/toolsclip
+tools/toolshint
+tools/toolsinvisible
+tools/toolsskip
+tools/toolstrigger
+
+256 models/infected/gibs/gibs
+512 models/infected/common/common_male_lower_01
+512 models/infected/common/common_male_upper_05
+512 models/infected/common/female_01/common_female_casual_lower_01
+512 models/infected/common/female_01/common_female_casual_upper_01
+512 models/infected/common/military_national_guard/common_military_lower_01
+512 models/infected/common/military_national_guard/common_military_upper_01
+512 models/infected/common/rural/common_rural_upper_01
+512 models/infected/common/worker/common_worker_male_lower_01
+512 models/infected/common/worker/common_worker_male_upper_01
+512 models/infected/common/worker/common_worker_male_upper_02
+512 models/infected/common/common_male_upper_05
+512 models/infected/common/female_01/common_female_casual_upper_01
+512 models/infected/common/law_enforcement/common_police_male_upper_01
+512 models/infected/common/military_national_guard/common_military_upper_01
+512 models/infected/common/rural/common_rural_upper_01
+512 models/infected/common/worker/common_worker_male_upper_01
+512 models/infected/common/worker/common_worker_male_upper_02
+
+1024 models/infected/boomer/boomer
+512 models/infected/boomer/boomer_normal
+1024 models/infected/hunter/hunter_01
+512 models/infected/hulk/hulk_01_normal
+1024 models/infected/smoker/smoker
+512 models/infected/smoker/smoker_normal
+1024 models/infected/witch/witch
+512 models/infected/witch/witch_hair
+512 models/infected/witch/witch_normal
+
+512 models/survivors/biker/francis_normal
+512 models/survivors/biker/francis_head_normal
+512 models/survivors/teenangst/zoey_normal
+512 models/survivors/teenangst/zoey_head_normal
+512 models/survivors/manager/louis_normal
+512 models/survivors/manager/louis_head_normal
+512 models/survivors/namvet/bill_normal
+512 models/survivors/namvet/bill_head_normal
+
+512 models/v_models/infected/v_hulk
+512 models/v_models/weapons/autoshot/m4super
+512 models/v_models/weapons/pistol/v_pistol_reference
+512 models/v_models/weapons/rifle/m16a2
+512 models/v_models/weapons/shotgun/v_pump_shotgun_reference
+512 models/v_models/weapons/smg/uzi
+512 models/v_models/weapons/sniper/v_sniper_reference
+
+256 decals/drainage_stain_02
+256 decals/drainage_stain_03
+512 concrete/pavement2_height-ssbump
+"512 models/props_doors/checkpoint door"
+512 models/deadbodies/deadbodies_super
+512 decals/decals_mod2x
+512 decals/trash01
+512 models/deadbodies/deadbodies_super
+512 models/props/de_nuke/truck_nuke
+256 models/props_downtown/column_details_mansion
+128 models/props_downtown/roof_trim_mansion01
+512 models/props_downtown/railings
+512 models/props_equipment/cargo_container01
+512 models/props_foliage/urban_trees_barks01
+512 models/props_foliage/urban_trees_branches02_mip0
+512 models/props_foliage/urban_trees_branches03_mip0
+512 models/props_highway/bridgeramp
+512 models/props_fortifications/barricade001_mip0
+256 models/props_junk/physics_trash_hospital
+512 models/props_office/vending_machine01
+512 models/props_unique/jukebox
+256 models/props_unique/jukebox_envmap
+512 models/props_urban/outhouse001
+128 models/props_urban/stoop001
+512 models/props_vehicles/4carz1024
+256 models/props_vehicles/4carz1024_glass
+256 models/props_vehicles/bus01_a_2
+256 models/props_vehicles/bus01_b_2
+512 models/props_vehicles/flatnose_truck
+256 models/props_vehicles/flatnose_truck_glass
+512 models/props_vehicles/semi_trailer
+256 models/props_vehicles/semi_trailer_ref
+128 models/props_waterfront/awning
+256 overlays/wall_stain001
