@@ -26,6 +26,6 @@ In addition, I use Hammer++ for its QOL features and fixes, and Tools++ to help 
 **NOTE:** If you compile No Mercy chapter 5, make sure you also add _-blocksize 2048_ to VBSP++ on compile, or else parts of the hospital will disappear during the outro cutscene!
 
 # Credits
-**Ceno, JaHu, мяFunreal, FatherPickle, 73MP3ST, Spicy_Jam, and emowanwanlife** for helping me out while making these ports. Without all of you, this wouldn't have been possible.
+**Ceno, JaHu, мяFunreal, FatherPickle, 73MP3ST, Katana™, Spicy_Jam, Chex, and emowanwanlife** for helping me out while making these ports. Without all of you, this wouldn't have been possible.
 
 **Valve**, for making all the original maps.
