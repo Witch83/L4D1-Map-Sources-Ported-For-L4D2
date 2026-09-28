@@ -10,6 +10,14 @@ With that said, here's what changed:
 - Merged survival mode .lmp file content into the actual vmf's and changed the logic where necessary.
 - Used VScript only where needed.
 
+# Files Included in This Repository
+- VMF's (hammer map source)
+- Nav meshes
+- Exclude.lst's (ripped from first game)
+- Commentary.txt's (ripped from first game)
+- VScripts
+- Custom Materials (currently only for Dead Air's water to not cause issues in L4D2)
+
 # Compile Settings
 These are the settings I use for my map compiles to ensure perfectly accurate lighting.
 <img width="1215" height="346" alt="image" src="https://github.com/user-attachments/assets/3a8454dd-eb25-44a4-a64b-4cc8bcdea6dd" />
