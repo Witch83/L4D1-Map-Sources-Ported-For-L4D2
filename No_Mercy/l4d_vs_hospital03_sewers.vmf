@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8873"
-	"mapversion" "34"
+	"mapversion" "42"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -107,7 +107,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "34"
+	"mapversion" "42"
 	"classname" "worldspawn"
 	"comment" "Decompiled by BSPSource v1.4.8 from l4d_vs_hospital03_sewers"
 	"detailmaterial" "detail/detailsprites"
@@ -584773,6 +584773,7 @@ entity
 	"id" "31010"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "16340 16336"
 	"origin" "10880 6396 72"
 	editor
 	{
@@ -584857,6 +584858,7 @@ entity
 	"id" "31016"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "4713 835 12474 4720"
 	"origin" "13262 7903 -208"
 	editor
 	{
@@ -585025,6 +585027,7 @@ entity
 	"id" "31028"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "21391 25492 24384 29448 23551 11562 747 28408 11582 9079 28204 11543 874 11548 11556 11575 754 866 11569"
 	"origin" "14568 11873 -331"
 	editor
 	{
@@ -585067,6 +585070,7 @@ entity
 	"id" "31031"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "16604 18367 16625 16611 16594"
 	"origin" "13255 8652 -488"
 	editor
 	{
@@ -585193,6 +585197,7 @@ entity
 	"id" "31040"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "9473 64 9494 9486 6948 1080 9480 9665"
 	"origin" "11806 6644 25"
 	editor
 	{
@@ -585854,6 +585859,7 @@ entity
 	"id" "31087"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "6654 11509 27162 24721 11467 11474 761 20704 11516 20999 6661"
 	"origin" "13988 11520 -318"
 	editor
 	{
