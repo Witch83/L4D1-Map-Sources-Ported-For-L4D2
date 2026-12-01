@@ -23,7 +23,7 @@ These are the settings I use for my map compiles to ensure perfectly accurate li
 <img width="1215" height="346" alt="image" src="https://github.com/user-attachments/assets/3a8454dd-eb25-44a4-a64b-4cc8bcdea6dd" />
 In addition, I use Hammer++ for its QOL features and fixes, and Tools++ to help with the compile process (except for VRAD++ since I personally experienced bugs & inaccurate lighting while using it before).
 
-**NOTE:** If you compile No Mercy chapter 5, make sure you also add _-blocksize 2048_ to VBSP++ on compile, or else parts of the hospital will disappear during the outro cutscene!
+**NOTE:** If you compile No Mercy chapter 5, make sure you also add _-blocksize 4096_ to VBSP++ on compile, or else parts of the hospital will disappear during the outro cutscene!
 
 # Credits
 **Ceno, JaHu, мяFunreal, FatherPickle, 73MP3ST, Katana™, Spicy_Jam, Chex, and emowanwanlife** for helping me out while making these ports. Without all of you, this wouldn't have been possible.
