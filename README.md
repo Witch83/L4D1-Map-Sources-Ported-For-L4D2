@@ -25,7 +25,7 @@ In addition, I use Hammer++ for its QOL features and fixes, and Tools++ to help 
 
 **NOTE 1:** If you compile No Mercy chapter 5, make sure you also add _-blocksize 4096_ to VBSP++ on compile, or else parts of the hospital will disappear during the outro cutscene!
 
-**NOTE 2:** If you compile Blood Harvest chapter 1 (both coop and vs versions) you might wanna use default VBSP, since VBSP++ as of writing this prevents the map from compiling due to the rope bridge in it.
+**NOTE 2:** If you compile Blood Harvest chapter 1 you might wanna use default VBSP, since VBSP++ as of writing this prevents the map from compiling due to the rope bridge in it.
 
 # Credits
 **Ceno, JaHu, мяFunreal, FatherPickle, 73MP3ST, Katana™, Spicy_Jam, Chex, and emowanwanlife** for helping me out while making these ports. Without all of you, this wouldn't have been possible.
