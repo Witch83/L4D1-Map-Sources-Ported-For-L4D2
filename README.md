@@ -33,3 +33,7 @@ In addition, I use Hammer++ for its QOL features and fixes, and Tools++ to help 
 **Ceno, JaHu, мяFunreal, FatherPickle, 73MP3ST, Katana™, Spicy_Jam, Chex, and emowanwanlife** for helping me out while making these ports. Without all of you, this wouldn't have been possible.
 
 **Valve**, for making all the original maps.
+
+# Links
+[The Original L4D1 Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3767101498)
+[The Original L4D1 Campaigns: Post-Launch](https://steamcommunity.com/sharedfiles/filedetails/?id=3793504016)
