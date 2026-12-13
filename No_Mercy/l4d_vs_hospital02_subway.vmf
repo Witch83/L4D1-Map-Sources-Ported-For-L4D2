@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8873"
-	"mapversion" "56"
+	"mapversion" "75"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -101,7 +101,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "56"
+	"mapversion" "75"
 	"classname" "worldspawn"
 	"comment" "Decompiled by BSPSource v1.4.8 from l4d_vs_hospital02_subway"
 	"detailmaterial" "detail/detailsprites"
@@ -652688,6 +652688,7 @@ entity
 	"id" "35270"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "15223 3578 3271 3579"
 	"origin" "7341 4411 73"
 	editor
 	{
@@ -652786,6 +652787,7 @@ entity
 	"id" "35278"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "920 943 2595 5638"
 	"origin" "7706 3416 200"
 	editor
 	{
@@ -652870,6 +652872,7 @@ entity
 	"id" "35284"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "2630 4278 441 5708 4077 2644 4082 4954 4069 4150 4185 4158 4105 4964 4966 4174 4177 4145 4138 4137 4143 4181 4129 4128 20636 20637 20635 20634"
 	"origin" "8313 5137 119"
 	editor
 	{
@@ -652982,6 +652985,7 @@ entity
 	"id" "35292"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "3694 7376 17038 17080 17063 17073 17030 3794 15322 3585"
 	"origin" "7858 4559 73"
 	editor
 	{
@@ -652996,6 +653000,7 @@ entity
 	"id" "35293"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "7371 17094 3768 7160 7182 7166 7173"
 	"origin" "7424 3896 80"
 	editor
 	{
@@ -653193,6 +653198,7 @@ entity
 	"id" "35307"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "1391 1221 1186 1202 1347 1169"
 	"origin" "3020 4390 -236"
 	editor
 	{
@@ -653319,6 +653325,7 @@ entity
 	"id" "35319"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "9575 9571 2725 2716 2702 9596 9604 9590 9584 9606 9598 10587 2712"
 	"origin" "4047 3612 -463"
 	editor
 	{
@@ -653417,6 +653424,7 @@ entity
 	"id" "35326"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "18472 17370 17658"
 	"origin" "10708 4985 96"
 	editor
 	{
@@ -653431,6 +653439,7 @@ entity
 	"id" "35327"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "943 12188 12000 2595 5638"
 	"origin" "7248 3294 302"
 	editor
 	{
@@ -655071,7 +655080,7 @@ entity
 	"id" "9392015"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
-	"sides" "308620 308608 227768 308584"
+	"sides" "3896 1242 3879 3854"
 	"origin" "3174.01 3736.29 -238"
 	editor
 	{
@@ -655101,7 +655110,7 @@ entity
 	"id" "9403920"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
-	"sides" "1136 1090 12161 1102 1109 2514"
+	"sides" "1136 1090 23855 1102 1109 2514 22349 27834 31761 26604 20283 20076 23045 29239 33186"
 	"origin" "4498.55 4340.86 -264"
 	editor
 	{
@@ -655116,7 +655125,7 @@ entity
 	"id" "9403926"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
-	"sides" "6506 2658 1057 6514 4546 1034 1053"
+	"sides" "6506 2658 1057 6514 4546 1034 1053 24372 33469 27843"
 	"origin" "4600.87 3801.49 -257.386"
 	editor
 	{
@@ -655131,8 +655140,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[7188.49 2808.71 -202.289]"
-		"look" "[7170 3049.06 -315.722]"
+		"position" "[7812.72 3347.6 330.587]"
+		"look" "[7606.08 3441.35 190.989]"
 	}
 }
 cordons

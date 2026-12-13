@@ -1,8 +1,8 @@
 versioninfo
 {
 	"editorversion" "400"
-	"editorbuild" "8871"
-	"mapversion" "39"
+	"editorbuild" "8873"
+	"mapversion" "53"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -119,7 +119,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "39"
+	"mapversion" "53"
 	"classname" "worldspawn"
 	"comment" "Decompiled by BSPSource v1.4.8 from l4d_vs_hospital01_apartment"
 	"detailmaterial" "detail/detailsprites"
@@ -373996,6 +373996,7 @@ entity
 	"id" "19803"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "3732 3741 3685 3676 3235 1461 1448 3706 3720 3709 1455 3699 3692 3727 209 92"
 	"origin" "1679 1139 468"
 	editor
 	{
@@ -374038,6 +374039,7 @@ entity
 	"id" "19806"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "1029 492 866 2594 2600 833 1024 1428"
 	"origin" "1694 1098 194"
 	editor
 	{
@@ -374080,6 +374082,7 @@ entity
 	"id" "19809"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "14988 14103 14291 12038 18241 14991 12035 14293 12034 14058 14056 14059 1411"
 	"origin" "1718 855 180"
 	editor
 	{
@@ -374108,6 +374111,7 @@ entity
 	"id" "19811"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "635"
 	"origin" "2032 736 188"
 	editor
 	{
@@ -374164,6 +374168,7 @@ entity
 	"id" "19815"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "1469 3422"
 	"origin" "1950 919 68"
 	editor
 	{
@@ -374178,6 +374183,7 @@ entity
 	"id" "19816"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "2865 1193 2851 876 880 2482 2489 2503 2496"
 	"origin" "2376 1504 68"
 	editor
 	{
@@ -374290,6 +374296,7 @@ entity
 	"id" "19824"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "573 1536 12602 18566 18007 12671 12765 12767 12770 12766 12768 12598 12599 12597 12600 12674 12672 12675 12673 18010 18008 18009 18005 1531 18568 18567 18569 18570"
 	"origin" "2232 1148 175"
 	editor
 	{
@@ -374332,6 +374339,7 @@ entity
 	"id" "19827"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "13895 15578 14604 5321 17314 15009 15013 5307 5314 5522 1365"
 	"origin" "2716 4222 87"
 	editor
 	{
@@ -374346,6 +374354,7 @@ entity
 	"id" "19829"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "3158 1301"
 	"origin" "1145 3092 39"
 	editor
 	{
@@ -374360,6 +374369,7 @@ entity
 	"id" "19830"
 	"classname" "env_cubemap"
 	"cubemapsize" "0"
+	"sides" "2595 2536 2586 2576"
 	"origin" "1631 1303 182"
 	editor
 	{
